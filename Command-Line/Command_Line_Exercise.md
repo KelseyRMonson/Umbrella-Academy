@@ -208,7 +208,7 @@ To check on the progress of the job (whether it is pending or running, how long 
 ## Step 7: Debug (as Needed)
 Once the job has finished, we can check to see whether it was successful. 
 
-View the log and error files that have been generated in your `Scripts` folder. If we just want to look at a file and not edit it, we can use `less` to open it, and `ctrl + z` to close it.
+View the log and error files that have been generated in your `Scripts` folder. If we just want to look at a file and not edit it, we can use `less` to open it, and `q` to close it.
 
 **Were your jobs successful? How do you know?**
 
