@@ -1,0 +1,13 @@
+sample_id,subject_id,condition,sex,age,tissue,preservation,block_or_specimen_id,collection_date,processing_date,operator,batch,run_date,chip_or_slide,lane_or_channel,capture_area,multiplex_tag,dissociation_time_min,cell_count,viability_pct,rna_quality_metric,rna_quality_value,kit_lot,assay,notes
+S01,M07,Vehicle,F,10 wk,Spleen,Fresh,,2027-03-03,2027-03-03,KM,B2,2027-03-03,CHIP02,1,,,47,1180,91,RIN,8.9,Kit X lot 1234,scRNA-seq,
+S02,M01,Drug,F,10 wk,Spleen,Fresh,,2027-03-01,2027-03-01,KM,B1,2027-03-01,CHIP01,1,,,42,1150,93,RIN,8.9,Kit X lot 1234,scRNA-seq,
+S03,M11,Vehicle,F,10 wk,Spleen,Fresh,,2027-03-08,2027-03-08,JT,B3,2027-03-08,CHIP03,1,,,72,910,81,RIN,8.4,Kit X lot 5678,scRNA-seq,
+S04,M04,Drug,M,10 wk,Spleen,Fresh,,2027-03-01,2027-03-01,KM,B1,2027-03-01,CHIP01,2,,,44,1200,92,RIN,9.1,Kit X lot 1234,scRNA-seq,
+S05,M09,Vehicle,F,10 wk,Spleen,Fresh,,2027-03-08,2027-03-08,JT,B3,2027-03-08,CHIP03,2,,,78,860,79,RIN,8.2,Kit X lot 5678,scRNA-seq,
+S06,M05,Drug,F,10 wk,Spleen,Fresh,,2027-03-03,2027-03-03,KM,B2,2027-03-03,CHIP02,2,,,48,1100,90,RIN,8.8,Kit X lot 1234,scRNA-seq,
+S07,M02,Drug,M,10 wk,Spleen,Fresh,,2027-03-01,2027-03-01,KM,B1,2027-03-01,CHIP01,3,,,45,1240,91,RIN,9.0,Kit X lot 1234,scRNA-seq,
+S08,M12,Vehicle,M,10 wk,Spleen,Fresh,,2027-03-08,2027-03-08,JT,B3,2027-03-08,CHIP03,3,,,80,800,78,RIN,8.1,Kit X lot 5678,scRNA-seq,
+S09,M06,Drug,M,10 wk,Spleen,Fresh,,2027-03-03,2027-03-03,KM,B2,2027-03-03,CHIP02,3,,,50,1020,89,RIN,8.6,Kit X lot 1234,scRNA-seq,
+S10,M10,Vehicle,M,10 wk,Spleen,Fresh,,2027-03-08,2027-03-08,JT,B3,2027-03-08,CHIP03,4,,,85,720,76,RIN,8.0,Kit X lot 5678,scRNA-seq,
+S11,M03,Drug,F,10 wk,Spleen,Fresh,,2027-03-01,2027-03-01,KM,B1,2027-03-01,CHIP01,4,,,40,1080,94,RIN,8.7,Kit X lot 1234,scRNA-seq,
+S12,M08,Vehicle,M,10 wk,Spleen,Fresh,,2027-03-03,2027-03-03,KM,B2,2027-03-03,CHIP02,4,,,52,990,88,RIN,8.7,Kit X lot 1234,scRNA-seq,

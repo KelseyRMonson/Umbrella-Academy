@@ -1,0 +1,1 @@
+sample_id,subject_id,condition,sex,age,tissue,preservation,block_or_specimen_id,collection_date,processing_date,operator,batch,run_date,chip_or_slide,lane_or_channel,capture_area,multiplex_tag,dissociation_time_min,cell_count,viability_pct,rna_quality_metric,rna_quality_value,kit_lot,assay,notes
