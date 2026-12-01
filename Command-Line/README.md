@@ -22,6 +22,11 @@ These reads are gzipped to save space (hence `.fastq.gz`).
   - This script is for reference and is not used in the exercise.
   - Includes minimal comments and annotations.
   - This emulates what a real script for running fastp would look like.
+- **[FastP_primer.sh](FastP_primer.sh): Script for the primer exercise**
+  - Runs everything in your personal work directory. The only line to edit is the allocation account.
+
+### 3b. [Primer_Exercise.md](Primer_Exercise.md)
+A shortened version of the exercise for the single-cell and spatial prep primer. Students download the data from this repository, work in their own work directory, and finish by interpreting the MultiQC report.
 
 ### 4. [command_line_cheat_sheet.md](command_line_cheat_sheet.md)
 A cheat sheet including the commands used in the exercise, with full explanations and use cases. 
