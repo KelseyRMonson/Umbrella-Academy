@@ -72,14 +72,18 @@ echo "Forward read: ${FWD_READ}"
 echo "Reverse read: ${REV_READ}"
 
 # Here it is, actual FastP command! (All this for one line of code)
-fastp -i ${FWD_READ} -I ${REV_READ} -o ${FWD_PAIRED_OUT} -O ${REV_PAIRED_OUT}
+fastp -i ${FWD_READ} -I ${REV_READ} -o ${FWD_PAIRED_OUT} -O ${REV_PAIRED_OUT} \
+      -h ${OUT_DIR}/${MY_NAME}/${SAMPLE_ID}/${SAMPLE_ID}.fastp.html \
+      -j ${OUT_DIR}/${MY_NAME}/${SAMPLE_ID}/${SAMPLE_ID}.fastp.json
     # -i and -I tell it the forward and reverse inputs (the raw .fastq files)
     # -o and -O tell it the forward and reverse outputs (the trimmed .fastq files)
+    # -h and -j tell it where to write the HTML and JSON quality reports
+    # The "\" at the end of a line continues the command on the next line
 # And that's it!
 
-mv fastp.* ${OUT_DIR}/${MY_NAME}/${SAMPLE_ID}
-    # FastP creates a nice HTML/json file with quality statistics
-    # This line moves those files into the output folder
+    # Why name the reports? By default, fastp writes "fastp.html" and "fastp.json" into the folder you submitted from.
+    # In an array job, several samples can run at the same time, so they would all write (and overwrite) the same two files.
+    # Giving each sample its own report names in its own output folder keeps them separate.
 
 # This chunk is also optional for the same reason as above
 echo "Finished fastp trimming ${SAMPLE_ID}"

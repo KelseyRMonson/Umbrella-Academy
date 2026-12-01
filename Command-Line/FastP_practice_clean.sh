@@ -34,9 +34,9 @@ echo "Starting fastp trimming ${SAMPLE_ID}"
 echo "Forward read: ${FWD_READ}"
 echo "Reverse read: ${REV_READ}"
 
-fastp -i ${FWD_READ} -I ${REV_READ} -o ${FWD_PAIRED_OUT} -O ${REV_PAIRED_OUT}
-
-mv fastp.* ${OUT_DIR}/${MY_NAME}/${SAMPLE_ID}
+fastp -i ${FWD_READ} -I ${REV_READ} -o ${FWD_PAIRED_OUT} -O ${REV_PAIRED_OUT} \
+      -h ${OUT_DIR}/${MY_NAME}/${SAMPLE_ID}/${SAMPLE_ID}.fastp.html \
+      -j ${OUT_DIR}/${MY_NAME}/${SAMPLE_ID}/${SAMPLE_ID}.fastp.json
 
 echo "Finished fastp trimming ${SAMPLE_ID}"
 echo `date`
