@@ -182,7 +182,7 @@ Just type `nano` and your file name to open the file interactively for editing, 
 ### View file contents: `less`
 Use this if you only want to read the contents of a file, not edit it. This is often the safer option because you don't risk accidentally modifying a file you don't intend to change. 
 
-As with `nano`, simply type `less` and the name of the file you wish to view. 
+As with `nano`, simply type `less` and the name of the file you wish to view. Press `q` to close it. 
 
 > 🧠 **Extra Credit:** Typing `head` and your file name will print just the top 10 lines of your file. Typing `tail` will show you the bottom 10. These are good for quick peeks at your files.
 
